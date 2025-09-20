@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dale Ace Prades – Virtual Assistant Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { background: #f4f8fb; margin: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    header { background: #022b5f; color: #fff; padding: 2em 0 1em; text-align: center; }
+    header h1 { margin: 0 0 0.3em; font-size: 2.5em; }
+    header p { margin: 0 0 1em; font-size: 1.1em; }
+    nav { background: #18477c; color: #fff; }
+    nav ul { list-style: none; padding: 0; display: flex; justify-content: center; margin: 0; }
+    nav ul li { margin: 0 1.3em; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+    main { max-width: 800px; margin: 2em auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 14px rgba(0,0,0,0.08); padding: 2em; }
+    section { margin-bottom: 2em; }
+    h2 { color: #18477c; margin-bottom: 0.7em; }
+    ul.skills-list, ul.experience-list { padding-left: 1.5em; }
+    .testimonials { background: #f9fafc; border-left: 6px solid #18477c; padding: 1.2em; margin: 1em 0; color: #333; }
+    .testimonial-rating { color: #059e51; font-weight: bold; }
+    .portfolio-btns a { background: #022b5f; color: #fff; padding: 0.5em 1.2em; border-radius: 4px; margin: 0 0.5em 0.5em 0; display: inline-block; text-decoration: none; }
+    footer { background: #022b5f; color: #fff; text-align: center; padding: 1.5em 0 1em; font-size: 1em; margin-top: 2em; }
+    @media (max-width: 600px) {
+      nav ul { flex-direction: column; gap: 0.4em; }
+      main { padding: 0.8em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dale Ace Prades</h1>
+    <p>Motivated & Detail-Oriented Virtual Assistant | Trained Leader | Design, Data & Administrative Support Specialist</p>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am Dale Ace Prades, a Virtual Assistant with a background in discipline, leadership, and organization from the Philippine Military Academy. Alongside academic studies in Political Science and Management, I have hands-on experience in review management and administrative support for eye clinics, developing strong professional and communication skills.
+      </p>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Virtual Assistance & Administrative Support</li>
+        <li>Canva & Adobe Photoshop Design</li>
+        <li>Microsoft Excel & Google Sheets (Data Entry, Tracking, Reporting)</li>
+        <li>Email Management</li>
+        <li>Academic Writing & Research</li>
+        <li>Content and Report Creation</li>
+        <li>Time Management & Organization</li>
+        <li>Web & AI Platform Support (ChatGPT, Perplexity, Gemini)</li>
+      </ul>
+    </section>
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <ul class="experience-list">
+        <li>
+          <strong>Virtual Assistant</strong> – Special Vision Marketing (US Eye Clinics), Upwork (2025–Present)
+          <ul>
+            <li>Handled data entry/management in Google Sheets, coding, Canva projects, website editing, and team communication.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Military Academy Cadet</strong> – Philippine Military Academy (2020–2025)
+          <ul>
+            <li>Completed rigorous discipline/leadership training, managed classroom activities, developed lesson plans, and produced well-researched academic writing.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Virtual Assistant – Eye Clinic Review Support (Freelance)</strong>
+          <ul>
+            <li>Managed patient feedback, clinic review reports, data spreadsheets, and visual material creation; provided administrative support.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>BS in Management, Philippine Military Academy (2020–2026)</li>
+        <li>Bachelor of Arts in Political Science, CAP College (Expected 2026)</li>
+      </ul>
+    </section>
+    <section id="portfolio">
+      <h2>Portfolio & Links</h2>
+      <div class="portfolio-btns">
+        <a href="#">View My CV</a>
+        <a href="#">Introduction</a>
+        <a href="#">Art & Virtual Assistant Showreel</a>
+      </div>
+    </section>
+    <section id="testimonials">
+      <h2>Testimonials & Endorsements</h2>
+      <div class="testimonials">
+        <span class="testimonial-rating">5.0</span> Aug 21, 2025 - Sep 19, 2025:<br>
+        “Very motivated and hard working, thanks.”<br>
+        <em>— Upwork Client</em>
+      </div>
+      <div class="testimonials">
+        “Thank you for the opportunity given to me. Very good experience ❤️”<br>
+        <em>— Dale Ace Prades, Freelancer’s response</em>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:daleace@example.com">daleace@example.com</a></p>
+      <p>Available for freelance or remote roles. Let’s connect!</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Dale Ace Prades. Portfolio website | Virtual Assistant & Creative Support Specialist
+  </footer>
+</body>
+</html>
